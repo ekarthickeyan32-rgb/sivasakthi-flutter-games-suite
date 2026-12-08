@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1F2E7A"
+    tools:context="com.example.floyd.ludogame.PlayerSelect">
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:src="@drawable/icon"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="60dp" />
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/logo"
+        android:text="LUDO BLAZE"
+        android:fontFamily="casual"
+        android:textStyle="bold"
+        android:textColor="#F3C010"
+        android:textSize="36sp"
+        android:gravity="center"
+        android:layout_marginTop="20dp"/>
+
+    <LinearLayout
+        android:id="@+id/btn_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/titleText"
+        android:layout_marginTop="40dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btn_2_players"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:background="@drawable/start_btn_bg"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:text="2 PLAYERS"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp"
+            android:onClick="Start2Players" />
+
+        <Button
+            android:id="@+id/btn_3_players"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:background="@drawable/start_btn_bg"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:text="3 PLAYERS"
+            android:elevation="8dp"
+            android:layout_marginBottom="15dp"
+            android:onClick="Start3Players" />
+
+        <Button
+            android:id="@+id/btn_4_players"
+            android:layout_width="220dp"
+            android:layout_height="55dp"
+            android:background="@drawable/start_btn_bg"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:text="4 PLAYERS"
+            android:elevation="8dp"
+            android:onClick="Start4Players" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"
+        android:text="© 2026 Sivasakthi Store. All rights reserved."
+        android:textColor="#AAAAAA"
+        android:textSize="14sp" />
+
+</RelativeLayout>

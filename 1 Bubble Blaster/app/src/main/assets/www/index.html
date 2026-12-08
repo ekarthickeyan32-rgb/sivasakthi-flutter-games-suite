@@ -1,0 +1,62 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Bubble Blaster</title>
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="keywords" content="Bubble Blaster, Game" />
+<meta name="description" content="Bubble Blaster Game"/>
+<meta name="viewport" content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no"/>
+<meta name="apple-mobile-web-app-capable" content="yes"/>
+<meta name="full-screen" content="true"/>
+<meta name="screen-orientation" content="portrait"/>
+<meta name="x5-fullscreen" content="true"/>
+<meta name="360-fullscreen" content="true"/>
+<style>
+body {
+text-align: center;
+background: #000000;
+padding: 0;
+border: 0;
+margin: 0;
+height: 100%;
+}
+html, body, div, canvas {
+-ms-touch-action: none;
+touch-action: none;
+}
+html {
+overflow: hidden;
+}
+div, canvas {
+display:block;
+padding: 0;
+border: 0;
+}
+</style>
+</head>
+<body>
+<div style="position:relative;" id="gameDiv"></div>
+<script>var document_class = "Main";</script>
+<script src="launcher/egret_require.js"></script>
+<script src="launcher/egret_loader.js"></script>
+<script type="text/javascript" src="cordova.js"></script>
+<script src="launcher/game-min.js"></script>
+<script type="text/javascript" src="admob_simple.js"></script>
+
+<script>
+var support = [].map && document.createElement("canvas").getContext;
+if (support) {
+egret_h5.startGame();
+}
+else {
+alert("Egret Does not support your current browser")
+}
+</script>
+
+<div style="position: absolute; bottom: 0; width: 100%; color: white; background: rgba(0,0,0,0.7); font-size: 10px; z-index: 999; padding: 5px; text-align: center; line-height: 1.5; font-family: sans-serif; pointer-events: none;">
+    &copy; Sivasakthi Stores. All Rights Reserved.
+</div>
+</body>
+</html>
